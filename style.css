@@ -15,19 +15,35 @@
   display: block;
 }
 
-/* Ukuran dokumentasi Diplomasi */
+/* DOKUMENTASI DIPLOMASI */
+.chapter-gallery {
+  margin-top: 30px;
+  width: 100%;
+}
+
 .chapter-gallery .gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 18px;
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
 }
 
 .chapter-gallery .gallery-grid img {
   width: 100%;
-  max-width: 700px;
+  max-width: 650px;
   height: 350px;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: left center;
   display: block;
   border: 1px solid rgba(125, 184, 255, 0.25);
   border-radius: 6px;
+  background: #061326;
 }
+
+@media (max-width: 600px) {
+  .chapter-gallery .gallery-grid img {
+    max-width: 100%;
+    height: 230px;
+  }
+}
+
+
