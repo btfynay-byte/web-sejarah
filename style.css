@@ -132,3 +132,46 @@
 }
 
 
+/* FIX VIDEO DAN INFORMASI BERSEBELAHAN */
+.video-information-layout {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr) !important;
+  align-items: center !important;
+  gap: 30px !important;
+  width: 100% !important;
+  max-width: 1500px !important;
+  margin: 35px auto !important;
+  padding: 0 25px !important;
+  box-sizing: border-box !important;
+}
+
+.video-information-layout .video-player {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+.video-information-layout .video-frame {
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+.video-information-layout .video-frame iframe {
+  width: 100% !important;
+  aspect-ratio: 16 / 9 !important;
+  height: auto !important;
+  display: block;
+}
+
+.video-information-layout .video-description {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 850px) {
+  .video-information-layout {
+    grid-template-columns: 1fr !important;
+  }
+}
+
