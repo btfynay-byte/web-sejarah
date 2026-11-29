@@ -34,6 +34,9 @@ const chapters = [
 ];
 const diplomacyMenu = document.getElementById('diplomacyMenu');
 const diplomacyDetail = document.getElementById('diplomacyDetail');
+function fixImagePath(src) {
+  return new URL(src, document.baseURI).href;
+}
 let activeChapter = 0;
 function renderChapter(index){
   activeChapter = (index + chapters.length) % chapters.length;
@@ -45,7 +48,11 @@ function renderChapter(index){
   <h3>DOKUMENTASI</h3>
   <div class="gallery-grid">
     ${c.images.map(src => `
-      <img src="${src}" alt="Dokumentasi perundingan">
+      <img
+  src="${fixImagePath(src)}"
+  alt="Dokumentasi perundingan"
+  onerror="console.error('Gambar gagal dimuat:', this.src)"
+>
     `).join('')}
   </div>
 </div>
