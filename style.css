@@ -47,131 +47,74 @@
 }
 
 /* VIDEO + INFORMASI SEJARAH */
-.video-information-layout {
-  display: grid;
-  grid-template-columns: 1.35fr 1fr;
-  gap: 30px;
-  align-items: center;
-  max-width: 1500px;
-  margin: 35px auto;
-  padding: 0 25px;
-}
 
-.video-player {
-  width: 100%;
-  overflow: hidden;
-  border-radius: 18px;
-  border: 1px solid rgba(85, 216, 255, 0.3);
-}
+/* ===== VIDEO PENJELASAN - FINAL LAYOUT ===== */
 
-.video-player iframe {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border: none;
-}
-
-.video-description {
-  padding: 30px;
-  background: linear-gradient(
-    145deg,
-    #102c48,
-    #07182d
-  );
-  border: 1px solid rgba(85, 216, 255, 0.25);
-  border-radius: 15px;
-  box-shadow: 0 10px 35px rgba(0,0,0,0.2);
-}
-
-.video-label {
-  color: #55d8ff;
-  font-size: 11px;
-  letter-spacing: 2px;
-}
-
-.video-description h2 {
-  color: #ffffff;
-  font-size: 30px;
-  margin: 20px 0 8px;
-}
-
-.video-description h3 {
-  color: #55d8ff;
-  font-size: 20px;
-  line-height: 1.5;
-}
-
-.video-description h4 {
-  color: #d5e5f5;
-  font-size: 15px;
-  line-height: 1.6;
-}
-
-.video-line {
-  width: 65px;
-  height: 3px;
-  background: #55d8ff;
-  margin: 22px 0;
-}
-
-.video-description p {
-  color: #aebfd2;
-  font-size: 15px;
-  line-height: 1.9;
-}
-
-@media (max-width: 850px) {
-  .video-information-layout {
-    grid-template-columns: 1fr;
-    padding: 0 15px;
-  }
-
-  .video-description {
-    padding: 22px;
-  }
-}
-
-
-/* FIX VIDEO DAN INFORMASI BERSEBELAHAN */
 .video-information-layout {
   display: grid !important;
-  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr) !important;
+  grid-template-columns: 1.3fr 0.9fr !important;
+  gap: 35px !important;
   align-items: center !important;
-  gap: 30px !important;
-  width: 100% !important;
+
+  width: calc(100% - 60px) !important;
   max-width: 1500px !important;
-  margin: 35px auto !important;
-  padding: 0 25px !important;
+  margin: 45px auto !important;
+  padding: 0 !important;
   box-sizing: border-box !important;
 }
 
+/* VIDEO KIRI */
 .video-information-layout .video-player {
   width: 100% !important;
+  max-width: none !important;
   min-width: 0 !important;
 }
 
 .video-information-layout .video-frame {
   width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  aspect-ratio: 16 / 9 !important;
   margin: 0 !important;
 }
 
 .video-information-layout .video-frame iframe {
   width: 100% !important;
-  aspect-ratio: 16 / 9 !important;
-  height: auto !important;
-  display: block;
+  height: 100% !important;
+  display: block !important;
 }
 
+/* INFORMASI KANAN */
 .video-information-layout .video-description {
   width: 100% !important;
+  max-width: none !important;
   min-width: 0 !important;
-  box-sizing: border-box !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 30px !important;
   margin: 0 !important;
+  box-sizing: border-box !important;
 }
 
+/* UKURAN TEKS */
+.video-description h2 {
+  font-size: 30px !important;
+}
+
+.video-description h3 {
+  font-size: 21px !important;
+}
+
+.video-description p {
+  font-size: 15px !important;
+  line-height: 1.8 !important;
+}
+
+/* TAMPILAN HP */
 @media (max-width: 850px) {
   .video-information-layout {
     grid-template-columns: 1fr !important;
+    width: calc(100% - 30px) !important;
+    gap: 20px !important;
   }
 }
-
