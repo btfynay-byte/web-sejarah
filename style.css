@@ -118,3 +118,68 @@
     gap: 20px !important;
   }
 }
+
+/* VIDEO PENJELASAN - PERBAIKAN FINAL */
+
+#video .video-layout {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.85fr) !important;
+  gap: 35px !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 1250px !important;
+  margin: 35px auto !important;
+}
+
+#video .video-frame {
+  width: 100% !important;
+  aspect-ratio: 16 / 9 !important;
+  height: auto !important;
+  min-width: 0 !important;
+}
+
+#video .video-frame iframe {
+  width: 100% !important;
+  height: 100% !important;
+  border: 0;
+}
+
+#video .video-side {
+  width: 100% !important;
+  max-width: none !important;
+  padding: 28px !important;
+  background: linear-gradient(145deg, #102c48, #07182d);
+  border: 1px solid rgba(104, 217, 255, .25);
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+#video .video-side h3 {
+  color: var(--cyan);
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+#video .video-side .video-subtitle {
+  color: #d5e5f5;
+  font-weight: 700;
+}
+
+#video .video-divider {
+  width: 65px;
+  height: 3px;
+  background: var(--cyan);
+  margin: 22px 0;
+}
+
+#video .video-side p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #a9bbcf;
+}
+
+@media (max-width: 800px) {
+  #video .video-layout {
+    grid-template-columns: 1fr !important;
+  }
+}
