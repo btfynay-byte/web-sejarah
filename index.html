@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071326">
+  <title>Digital History Museum | Perjuangan Mempertahankan Kemerdekaan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" data-page="home" aria-label="Digital History Museum">
+      <span class="brand-mark">H<span>+</span></span>
+      <span class="brand-copy"><b>DIGITAL HISTORY</b><small>MUSEUM • INDONESIA</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <button class="nav-link active" data-page="home">Beranda</button>
+      <button class="nav-link" data-page="profile">Profil</button>
+      <button class="nav-link" data-page="revolution">Revolusi Fisik</button>
+      <button class="nav-link" data-page="diplomacy">Diplomasi</button>
+      <button class="nav-link" data-page="video">Video Penjelasan</button>
+    <div class="top-actions">
+      <span class="live-dot"></span><span class="museum-label">MUSEUM ONLINE</span>
+      <button class="sound-btn" id="soundToggle" title="Putar atau jeda musik" aria-label="Putar musik">♫ <span id="soundText">MUSIC OFF</span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="page active" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span> DIGITAL EXHIBITION / 1945—1949</div>
+          <p class="hero-kicker">SEJARAH • PERJUANGAN • KEDAULATAN</p>
+          <h1>JEJAK<br><em>PERJUANGAN</em><br>INDONESIA<span class="title-dot">.</span></h1>
+          <p class="hero-description">Menelusuri perjalanan bangsa Indonesia dalam mempertahankan kemerdekaan melalui perjuangan fisik dan diplomasi.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" data-go="revolution">Jelajahi Museum <span>↗</span></button>
+            <button class="button button-ghost" data-go="profile">Tentang Pembuat <span>＋</span></button>
+          </div>
+          <div class="hero-meta">
+            <div><b>1945</b><span>AWAL KEMERDEKAAN</span></div>
+            <i></i>
+            <div><b>1949</b><span>PENGAKUAN KEDAULATAN</span></div>
+          </div>
+        </div>
+        <div class="hero-art reveal">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="art-glow"></div>
+          <div class="hero-image-frame">
+            <img src="https://i.ibb.co.com/twHq1FbF/awal.jpg" alt="awal" border="0"></a>
+             alt="Ganti dengan gambar utama bertema perjuangan kemerdekaan" onerror="this.style.display='none';this.parentElement.classList.add('https://ibb.co.com/TDw4NdHd')">
+            <div class="image-fallback"><span>1945</span><b>INDONESIA<br>MERDEKA</b><small>GANTI GAMBAR UTAMA</small></div>
+          </div>
+          <div class="floating-card card-top"><span class="tiny-line"></span><small>ARSIP SEJARAH</small><b>THE STRUGGLE<br>FOR FREEDOM</b></div>
+          <div class="floating-card card-bottom"><span class="card-icon">✳</span><div><small>KOLEKSI DIGITAL</small><b>PHYSICAL & DIPLOMATIC</b></div></div>
+          <div class="vertical-caption">REPUBLIC OF INDONESIA — HISTORICAL ARCHIVE</div>
+        </div>
+      </div>
+      <div class="home-bottom">
+        <div class="scroll-cue"><span class="scroll-line"></span> SCROLL UNTUK MENJELAJAH</div>
+        <div class="home-note">Sebuah ruang digital untuk mengenang<br>perjuangan mempertahankan kemerdekaan.</div>
+        <div class="index-number">01 <span>/ 04</span></div>
+      </div>
+      <div class="section-preview">
+        <div class="section-heading"><div><span class="eyebrow">PETA MUSEUM</span><h2>Jelajahi <em>Galeri</em></h2></div><p>Pilih ruang pameran untuk memulai perjalanan sejarah.</p></div>
+        <div class="feature-grid">
+          <button class="feature-card" data-go="profile"><span class="feature-no">01 / PROFILE</span><span class="feature-symbol">◎</span><b>Profil Pembuat</b><small>Kenali identitas di balik museum digital ini.</small><span class="feature-arrow">↗</span></button>
+          <button class="feature-card" data-go="revolution"><span class="feature-no">02 / PHYSICAL</span><span class="feature-symbol">✳</span><b>Revolusi Fisik</b><small>Perlawanan rakyat dalam mempertahankan kemerdekaan.</small><span class="feature-arrow">↗</span></button>
+          <button class="feature-card" data-go="diplomacy"><span class="feature-no">03 / DIPLOMACY</span><span class="feature-symbol">⌘</span><b>Jalur Diplomasi</b><small>Perundingan dan langkah menuju pengakuan kedaulatan.</small><span class="feature-arrow">↗</span></button>
+          <button class="feature-card" data-go="video"><span class="feature-no">04 / MULTIMEDIA</span><span class="feature-symbol">▷</span><b>Video Dokumentasi</b><small>Saksikan materi sejarah dalam bentuk audiovisual.</small><span class="feature-arrow">↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFILE -->
+    <section class="page inner-page" id="profile">
+      <div class="page-heading reveal"><div class="eyebrow"><span></span> 01 / ABOUT THE CREATOR</div><h1>IDENTITAS<br><em>PEMBUAT.</em></h1><p>Kenali penyusun dan tujuan pembuatan museum digital sejarah ini.</p></div>
+      <div class="profile-layout reveal">
+        <div class="profile-photo-wrap">
+          <div class="profile-photo">
+            <img src="https://i.ibb.co.com/fYCRqRTS/nai.jpg" alt="nai" border="0"></a> alt="Foto profil pembuat website" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')">
+            <div class="image-fallback"><span>YOUR</span><b>PHOTO<br>HERE</b><small>GANTI FOTO PROFIL</small></div>
+          </div>
+          <div class="photo-caption"><span class="live-dot"></span> DIGITAL EXHIBITION CREATOR</div>
+        </div>
+        <div class="profile-info">
+          <span class="eyebrow">STUDENT PROFILE / 2026</span>
+          <h2>Putri Anaya<br><em>Puspaningrum</em></h2>
+          <p class="profile-intro">selamat datang di museum digital ini semoga bisa menjadi sebagai media pembelajaran sejarah mengenai perjuangan bangsa Indonesia dalam mempertahankan kemerdekaan yang baik.</p>
+          <div class="identity-list">
+            <div><span>NAMA LENGKAP</span><b>Putri Anaya Puspaningrum</b></div>
+            <div><span>KELAS</span><b>XI TITL 2</b></div>
+            <div><span>NO. ABSEN</span><b>21</b></div>
+            <div><span>SEKOLAH</span><b>SMK NEGERI 7 SEMARANG</b></div>
+          </div>
+          <div class="profile-quote">“Mengenal sejarah bukan hanya mengingat masa lalu, tetapi memahami perjuangan yang membentuk masa kini.”</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVOLUTION -->
+    <section class="page inner-page" id="revolution">
+      <div class="page-heading reveal"><div class="eyebrow"><span></span> 02 / PHYSICAL REVOLUTION</div><h1>REVOLUSI<br><em>FISIK.</em></h1><p>Perjuangan melalui perlawanan bersenjata untuk mempertahankan kemerdekaan Republik Indonesia.</p></div>
+      <div class="topic-switcher reveal">
+        <button class="topic-tab active" data-topic="medan">01 <span>Pertempuran Medan Area</span></button>
+        
+      </div>
+      <article class="topic-panel active" id="topic-medan">
+        <div class="topic-hero">
+          <div><span class="eyebrow">SUMATERA UTARA • 1945</span><h2>Pertempuran<br><em>Medan Area</em></h2><p>Perlawanan rakyat Medan terhadap Sekutu dan NICA menjadi salah satu bukti bahwa kemerdekaan Indonesia harus dipertahankan.</p></div>
+          <div class="topic-visual"><img src="https://i.ibb.co.com/prBv9zkM/lb.jpg" alt="lb" border="0"></a>" alt="Dokumentasi Pertempuran Medan Area" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><div class="image-fallback"><span>MEDAN</span><b>AREA<br>1945</b><small>GANTI FOTO SEJARAH</small></div><span class="visual-index">ARCHIVE / 01</span></div>
+        </div>
+        <div class="content-columns">
+          <div class="content-block"><span class="eyebrow">LATAR BELAKANG</span><h3>Awal terjadinya perlawanan</h3><p>Setelah Indonesia memproklamasikan kemerdekaannya pada 17 Agustus 1945, semangat mempertahankan kemerdekaan mulai tumbuh di berbagai daerah, termasuk di wilayah Medan, Sumatra Utara. Masyarakat Medan menyambut kemerdekaan dengan penuh antusias dan berusaha membangun kekuatan untuk menjaga kedaulatan Republik Indonesia. Para pemuda mulai membentuk berbagai organisasi perjuangan sebagai wadah untuk menyatukan kekuatan rakyat. Salah satunya adalah Barisan Pemuda Indonesia (BPI) yang dipelopori oleh Achmad Tahir. Organisasi tersebut berperan dalam membangkitkan semangat nasionalisme, mengoordinasikan para pemuda, serta mempersiapkan diri menghadapi berbagai ancaman terhadap kemerdekaan.
+
+Namun, keadaan di Medan mulai mengalami ketegangan akibat kedatangan pasukan Sekutu yang ternyata diboncengi oleh NICA (Netherlands Indies Civil Administration), yaitu pemerintahan sipil Belanda yang berupaya mengembalikan kekuasaan kolonial di Indonesia. Kehadiran pasukan tersebut menimbulkan keresahan di kalangan masyarakat karena dianggap sebagai ancaman terhadap kemerdekaan yang baru saja diperoleh. Rakyat Medan khawatir bahwa kedatangan Sekutu dan NICA bukan hanya bertujuan mengurus tawanan perang dan melucuti senjata tentara Jepang, tetapi juga menjadi kesempatan bagi Belanda untuk kembali menguasai Indonesia.
+
+Ketegangan semakin meningkat karena tindakan pasukan NICA yang dianggap merendahkan harga diri bangsa Indonesia. Salah satu peristiwa yang memicu kemarahan rakyat adalah tindakan seorang serdadu NICA yang merampas dan menginjak-injak lencana Merah Putih milik seorang pemuda Indonesia di kawasan Jalan Bali. Tindakan tersebut dianggap sebagai penghinaan terhadap lambang perjuangan dan identitas bangsa yang telah merdeka. Hal ini membangkitkan kemarahan para pemuda dan masyarakat sehingga mendorong terjadinya perlawanan terhadap pihak NICA. Peristiwa tersebut menjadi salah satu pemicu penting munculnya pertempuran di wilayah Medan.
+
+Perlawanan rakyat Medan juga dilatarbelakangi oleh keinginan kuat untuk mempertahankan wilayah kekuasaan Republik Indonesia dari upaya penjajahan kembali. Para pemuda dan pejuang tidak ingin kemerdekaan yang telah diperjuangkan dengan pengorbanan besar kembali dirampas oleh bangsa asing. Mereka kemudian memperkuat organisasi perjuangan, mengumpulkan persenjataan, serta menjalin kerja sama untuk menghadapi ancaman yang semakin nyata. Semangat persatuan dan keberanian masyarakat menjadi kekuatan penting dalam menghadapi pasukan Sekutu dan NICA. Dengan demikian, perlawanan rakyat Medan merupakan bentuk nyata dari tekad bangsa Indonesia untuk menjaga kemerdekaan, mempertahankan kedaulatan, serta menolak segala bentuk penjajahan yang berusaha kembali hadir di tanah air.</p></div>
+          <div class="content-block"><span class="eyebrow">KRONOLOGI SINGKAT</span><h3>Peristiwa penting</h3><ul class="timeline-list"><li><b>9 Oktober 1945</b><span>Pasukan Sekutu di bawah pimpinan Brigadir Jenderal T.E.D. Kelly mendarat di Belawan, Medan, Sumatra Utara. Kedatangan mereka bertujuan membebaskan tawanan perang yang sebelumnya ditahan oleh Jepang serta mengurus pelucutan senjata tentara Jepang. Namun, kedatangan pasukan Sekutu turut diboncengi oleh NICA (Netherlands Indies Civil Administration), yaitu pemerintahan sipil Belanda yang berusaha mengembalikan kekuasaannya di Indonesia. Kehadiran NICA menimbulkan kecurigaan dan keresahan masyarakat karena dikhawatirkan menjadi awal kembalinya penjajahan Belanda.</span></li><li><b>13 Oktober 1945</b><span>Ketegangan antara rakyat Indonesia dan pihak NICA semakin meningkat setelah terjadi insiden di sebuah hotel di Jalan Bali, Medan. Seorang anggota NICA merampas dan menginjak-injak lencana Merah Putih yang dikenakan seorang pemuda Indonesia. Tindakan tersebut dianggap sebagai penghinaan terhadap simbol perjuangan bangsa sehingga memicu kemarahan para pemuda. Mereka kemudian melakukan penyerangan terhadap hotel yang menjadi tempat berkumpulnya anggota NICA. Bentrokan pun terjadi dan meluas ke beberapa wilayah, termasuk Pematangsiantar dan Brastagi. Peristiwa ini menjadi awal pecahnya perlawanan bersenjata yang dikenal sebagai Pertempuran Medan Area.</span></li><li><b>1 Desember 1945</b><span>Pasukan Sekutu memasang papan-papan pengumuman bertuliskan Fixed Boundaries of Protected Medan Area di sejumlah titik pinggiran Kota Medan. Papan tersebut digunakan untuk menunjukkan batas wilayah yang berada di bawah kekuasaan dan pengawasan Sekutu. Tindakan ini dianggap sebagai penetapan wilayah secara sepihak dan semakin memperkeruh hubungan dengan pihak Republik Indonesia. Sejak pemasangan papan tersebut, istilah Medan Area mulai dikenal luas dan digunakan untuk menyebut perjuangan rakyat dalam mempertahankan kemerdekaan di wilayah Medan.</span></li><li><b>1946</b><span>Perlawanan terus berlangsung dan meluas di berbagai wilayah sekitar Medan.</span></li></ul></div>
+        </div>
+        <div class="content-block full-block"><span class="eyebrow">TOKOH & MAKNA SEJARAH</span><h3>Semangat mempertahankan kemerdekaan</h3><p>Perlawanan melibatkan para pemuda, laskar, dan kekuatan bersenjata Republik. Tokoh yang dikenal dalam perjuangan di Medan antara lain Achmad Tahir dan para pemimpin perjuangan setempat. Pertempuran Medan Area menunjukkan keberanian rakyat dalam menolak kembalinya penjajahan serta pentingnya persatuan dalam mempertahankan kemerdekaan.</p></div>
+        <div class="gallery-block"><div class="section-heading"><div><span class="eyebrow">ARSIP VISUAL</span><h3>Dokumentasi <em>Perjuangan</em></h3></div><span class="edit-hint">GANTI FOTO DI FOLDER ASSETS / IMAGES</span></div><div class="gallery-grid"><div class="gallery-item"><img src="https://i.ibb.co.com/ynCj4mjr/peristiwa-penting.jpg" alt="peristiwa-penting" border="0"></a>" alt="Dokumentasi sejarah 1" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span>ARSIP 01</span></div><div class="gallery-item"><img src="https://i.ibb.co.com/0yCHGk1b/medan-area-2.jpg" alt="medan-area-2" border="0"></a>" alt="Dokumentasi sejarah 2" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span>ARSIP 02</span></div><div class="gallery-item"><img src="https://i.ibb.co.com/JjsT5Dcv/medan-area-3.jpg" alt="medan area 3" border="0"></a>" alt="Dokumentasi sejarah 3" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><span>ARSIP 03</span></div></div></div>
+      </article>
+      <article class="topic-panel" id="topic-documentation">
+        <div class="topic-hero compact-hero"><div><span class="eyebrow">HISTORICAL PHOTO ARCHIVE</span><h2>Galeri<br><em>Dokumentasi</em></h2><p>Kumpulan foto pendukung yang merekam tokoh, suasana, dan jejak perjuangan mempertahankan kemerdekaan.</p></div><div class="topic-visual"><img src="assets/images/dokumentasi-utama.jpg" alt="Dokumentasi sejarah" onerror="this.style.display='none';this.parentElement.classList.add('image-empty')"><div class="image-fallback"><span>HISTORICAL</span><b>PHOTO<br>ARCHIVE</b><small>GANTI FOTO UTAMA</small></div></div></div>
+      </article>
+    </section>
+
+    <!-- DIPLOMACY -->
+    <section class="page inner-page" id="diplomacy">
+      <div class="page-heading reveal"><div class="eyebrow"><span></span> 03 / DIPLOMATIC REVOLUTION</div><h1>JALUR<br><em>DIPLOMASI.</em></h1><p>Perjuangan mempertahankan kemerdekaan melalui perundingan, dukungan internasional, dan pengakuan kedaulatan.</p></div>
+      <div class="diplomacy-layout">
+        <aside class="diplomacy-menu"><span class="eyebrow">PILIH PERISTIWA</span><div id="diplomacyMenu"></div><div class="menu-footnote">07 CHAPTERS<br>1946 — 1949</div></aside>
+        <article class="diplomacy-detail" id="diplomacyDetail"></article>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="page inner-page" id="video">
+      <div class="page-heading reveal"><div class="eyebrow"><span></span> 04 / MULTIMEDIA ROOM</div><h1>VIDEO<br><em>PENJELASAN.</em></h1><p>Ruang audiovisual untuk menyaksikan penjelasan perjalanan sejarah.</p></div>
+      <div class="video-layout reveal">
+        
+<div class="video-frame" id="videoFrame">
+  <iframe
+    src="https://www.youtube.com/embed/llRY0-xUj14"
+    title="Video Penjelasan Museum Digital Sejarah"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
+
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home" data-page="home"><span class="brand-mark">H<span>+</span></span><span class="brand-copy"><b>DIGITAL HISTORY</b><small>MUSEUM • INDONESIA</small></span></a><span>MENJAGA INGATAN • MERAWAT PERJUANGAN</span><span>© 2026 DIGITAL HISTORY MUSEUM</span></footer>
+  <audio id="backgroundMusic" loop preload="none"><source src="assets/audio/musik-latar.mp3" type="audio/mpeg"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
